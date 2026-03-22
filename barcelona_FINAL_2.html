@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barcelona 3/30–4/5 🇪🇸 CP・Brenda・Crista</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Noto+Sans+TC:wght@300;400;500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf7f2;--card:#fff;--accent:#c4452c;--accent2:#d4883e;--gold:#9e7c1a;--gold-bg:#fdf6e3;--gold-border:#e8d5a3;--dark:#1a1a1a;--mid:#5a5a5a;--light:#9a9a9a;--border:#e8e0d6;--highlight-bg:#fef2f0;--r:12px;--sh:0 2px 16px rgba(0,0,0,.06)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Noto Sans TC','DM Sans',sans-serif;background:var(--bg);color:var(--dark);line-height:1.8;-webkit-font-smoothing:antialiased}
+.hero{background:linear-gradient(135deg,#1a1a2e 0%,#16213e 40%,#0f3460 100%);color:#fff;padding:48px 24px 40px;text-align:center;position:relative;overflow:hidden}
+.hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:80px;background:linear-gradient(transparent,var(--bg))}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(28px,5vw,42px);font-weight:900;letter-spacing:.02em;margin-bottom:8px}
+.hero p{font-size:14px;opacity:.75;font-weight:300}
+.hero .mem{display:flex;justify-content:center;gap:12px;margin-top:16px;flex-wrap:wrap}
+.hero .mem span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:4px 14px;font-size:13px}
+nav{position:sticky;top:0;z-index:100;background:var(--bg);border-bottom:1px solid var(--border);padding:0 8px;overflow-x:auto;-webkit-overflow-scrolling:touch;display:flex;gap:0;white-space:nowrap}
+nav button{flex-shrink:0;background:none;border:none;padding:11px 12px;font-size:12px;font-family:inherit;font-weight:500;color:var(--mid);cursor:pointer;border-bottom:3px solid transparent;transition:.2s}
+nav button.active{color:var(--accent);border-bottom-color:var(--accent);font-weight:700}
+.c{max-width:720px;margin:0 auto;padding:16px}
+.day{display:none}.day.active{display:block}
+.dh{padding:20px 0 12px}
+.dh h2{font-family:'Playfair Display',serif;font-size:24px;font-weight:700}
+.dh .sub{font-size:13px;color:var(--light);margin-top:2px}
+.tl{position:relative;padding-left:28px}
+.tl::before{content:'';position:absolute;left:10px;top:16px;bottom:16px;width:2px;background:var(--border)}
+.ti{position:relative;margin-bottom:20px}
+.ti::before{content:'';position:absolute;left:-22px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--border);border:2px solid var(--bg);z-index:1}
+.ti.bk::before{background:var(--gold)}
+.ti.hl::before{background:var(--accent);box-shadow:0 0 0 4px rgba(196,69,44,.15)}
+.tc{background:var(--card);border-radius:var(--r);padding:16px;box-shadow:var(--sh);border:1px solid var(--border)}
+.tc.bkc{border-left:4px solid var(--gold);background:linear-gradient(90deg,var(--gold-bg),var(--card) 40%)}
+.tc.hlc{border-left:4px solid var(--accent);background:linear-gradient(90deg,var(--highlight-bg),var(--card) 40%)}
+.tt{font-size:13px;font-weight:700;color:var(--accent);display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.bb{background:var(--gold);color:#fff;font-size:10px;padding:1px 7px;border-radius:10px;font-weight:500}
+.tn{font-size:16px;font-weight:700;margin:6px 0 4px}
+.td{font-size:13.5px;color:var(--mid);line-height:1.9}
+.td strong{color:var(--dark)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:11px;padding:2px 10px;border-radius:12px;font-weight:500}
+.tf{background:#fff3e0;color:#e65100}.ta{background:#f3e5f5;color:#6a1b9a}.te{background:#e3f2fd;color:#0d47a1}.tm{background:#f5f5f5;color:#616161}.tw{background:#e8eaf6;color:#283593}
+.mb{display:inline-flex;align-items:center;gap:5px;margin-top:10px;padding:6px 14px;background:#4285f4;color:#fff;border-radius:8px;font-size:12px;text-decoration:none;font-weight:500;transition:.2s;margin-right:6px}
+.mb:hover{background:#3367d6;transform:translateY(-1px)}
+.mb svg{width:14px;height:14px;fill:#fff}
+.trv{display:flex;align-items:center;gap:8px;margin:12px 0;padding:8px 14px;background:#f8f9fa;border-radius:8px;font-size:12px;color:var(--mid)}
+.st{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;margin:32px 0 16px;padding-top:16px;border-top:1px solid var(--border)}
+.ib{background:var(--card);border-radius:var(--r);padding:20px;box-shadow:var(--sh);border:1px solid var(--border);margin-bottom:16px}
+.ib h4{font-size:15px;font-weight:700;margin-bottom:8px;color:var(--accent)}
+.ib p,.ib li{font-size:13.5px;color:var(--mid);line-height:1.9}
+.sb{background:#fffbf0;border:1px solid #f0e6cc;border-radius:var(--r);padding:20px;margin:16px 0}
+.sb h3{font-family:'Playfair Display',serif;font-size:18px;margin-bottom:10px;color:var(--dark)}
+.sb p{font-size:13.5px;color:var(--mid);line-height:2}
+.rb{background:#f8f5ff;border:1px solid #e0d6f0;border-radius:var(--r);padding:14px;margin:10px 0;font-size:12.5px;line-height:2}
+.rl{font-weight:700;color:var(--accent2);font-size:11px;text-transform:uppercase;letter-spacing:.05em}
+.wb{background:#e8f4fd;border:1px solid #b3d9f2;border-radius:var(--r);padding:14px;margin:10px 0}
+.wb strong{color:#0d47a1}
+.wb p{font-size:13px;color:#1a5276;line-height:1.8}
+.ab{background:#fff8e1;border:1px solid #ffe082;border-radius:var(--r);padding:14px;margin:12px 0;font-size:13px;color:#5d4037}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
+@media(max-width:500px){.g2{grid-template-columns:1fr}}
+.fc{background:var(--card);border-radius:var(--r);padding:14px;border:1px solid var(--border)}
+.fc h5{font-size:14px;font-weight:700;margin-bottom:4px}
+.fc p{font-size:12.5px;color:var(--mid);line-height:1.7}
+.ei{font-size:24px;margin-bottom:6px;display:block}
+.lg{display:flex;flex-wrap:wrap;gap:12px;padding:16px 0;font-size:12px;color:var(--mid)}
+.lg span{display:flex;align-items:center;gap:4px}
+.lg .dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+footer{text-align:center;padding:32px 16px;font-size:12px;color:var(--light);border-top:1px solid var(--border);margin-top:32px}
+.db{font-size:12px;background:#e8eaf6;border:1px solid #c5cae9;border-radius:8px;padding:10px 14px;margin:8px 0;color:#283593}
+.term{display:inline;border-bottom:1px dashed var(--accent2);cursor:help;color:var(--dark);font-weight:500}
+.rest-card{background:var(--card);border-radius:var(--r);padding:16px;border:1px solid var(--border);margin-bottom:12px}
+.rest-card h5{font-size:15px;font-weight:700;margin-bottom:2px}
+.rest-card .rest-meta{font-size:12px;color:var(--light);margin-bottom:8px}
+.rest-card p{font-size:13px;color:var(--mid);line-height:1.8}
+.rest-card .must-order{background:#fff8e1;border-radius:8px;padding:8px 12px;margin-top:8px;font-size:12.5px;color:#5d4037}
+.shop-card{background:var(--card);border-radius:var(--r);padding:16px;border:1px solid var(--border);margin-bottom:12px}
+.shop-card h5{font-size:15px;font-weight:700;margin-bottom:4px}
+.shop-card p{font-size:13px;color:var(--mid);line-height:1.8}
+.choice-box{background:#f0f7ff;border:1px solid #b3d4fc;border-radius:var(--r);padding:16px;margin:12px 0}
+.choice-box h4{font-size:14px;font-weight:700;color:#1565c0;margin-bottom:6px}
+.choice-box p{font-size:13px;color:#37474f;line-height:1.8}
+details{margin:12px 0}
+details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--accent);padding:8px 0}
+details summary:hover{color:var(--dark)}
+.mapsvg{width:14px;height:14px;fill:#fff}
+
+.wiki-img{margin:10px 0;border-radius:10px;overflow:hidden;background:#f5f0eb;min-height:40px;position:relative}
+.wiki-img img{width:100%;max-height:260px;object-fit:cover;display:block;border-radius:10px}
+.wiki-img .img-loading{padding:12px;text-align:center;font-size:11px;color:#9a9a9a;font-style:italic}
+.wiki-img .img-credit{position:absolute;bottom:4px;right:4px;background:rgba(0,0,0,.55);color:#fff;font-size:9px;padding:2px 8px;border-radius:6px;text-decoration:none}
+.wiki-img .img-credit:hover{background:rgba(0,0,0,.8)}
+.wiki-img.hide{min-height:0;margin:0;padding:0;display:none}
+.wiki-img a.img-link{display:block;text-decoration:none;color:inherit}
+
+.ref-box{background:#e8f0fe;border:1px solid #b3cef5;border-radius:var(--r);padding:14px;margin:12px 0}
+.ref-box strong{color:#1a56b8;font-size:13px}
+.ref-box p{font-size:12.5px;color:#2c3e6b;line-height:1.9;margin-top:6px}
+.ref-link{display:inline-flex;align-items:center;gap:5px;margin:6px 6px 0 0;padding:5px 12px;background:#1a56b8;color:#fff;border-radius:7px;font-size:11.5px;text-decoration:none;font-weight:500;transition:.2s}
+.ref-link:hover{background:#0d3a8c;transform:translateY(-1px)}
+</style>
+</head>
+<body>
+
+<div class="hero">
+<h1>Barcelona 巴塞隆納</h1>
+<p>2026.3.30 (一) → 4.5 (日) ・聖週 Semana Santa × 高第逝世百年</p>
+<div class="mem">
+<span>👩‍💼 CP</span>
+<span>👩 Brenda（布董）</span>
+<span>👩 Crista（二妹）</span>
+</div>
+</div>
+
+<nav id="nav">
+<button class="active" onclick="S('d30')">3/30</button>
+<button onclick="S('d31')">3/31</button>
+<button onclick="S('d01')">4/1 達利</button>
+<button onclick="S('d02')">4/2 聖週四</button>
+<button onclick="S('d03')">4/3 受難日</button>
+<button onclick="S('d04')">4/4</button>
+<button onclick="S('d05')">4/5</button>
+<button onclick="S('culture')">📖 文化</button>
+<button onclick="S('food')">🍽 美食</button>
+<button onclick="S('art')">🎨 必看</button>
+<button onclick="S('shop')">🛍 伴手禮</button>
+<button onclick="S('tips')">📋 實用</button>
+</nav>
+
+<div class="c">
+<div class="lg">
+<span><span class="dot" style="background:var(--gold)"></span>已訂票</span>
+<span><span class="dot" style="background:var(--accent)"></span>重點</span>
+<span><span class="dot" style="background:var(--border)"></span>自由</span>
+</div>
+
+<!-- 3/30 -->
+<div class="day active" id="d30">
+<div class="dh"><h2>3/30（一）抵達巴塞隆納</h2><div class="sub">土耳其航空經伊斯坦堡 → 巴塞隆納</div></div>
+<div class="tl">
+<div class="ti bk"><div class="tc bkc">
+<div class="tt">抵達後 <span class="bb">已訂 Agoda</span></div>
+<div class="tn">🏨 Barcelona Airport Hotel</div>
+<div class="td"><strong>三人房，無早餐</strong><br>TWD 6,390＋稅 TWD 148.8（到店付）<br>機場接駁車40分鐘一班，建議直接叫 Uber<br><br>今晚好好休息！明天開始探索。</div>
+<a class="mb" href="https://www.google.com/maps?q=41.2969,2.0785" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>地圖</a>
+<div class="tags"><span class="tag tw">3人</span></div>
+</div></div>
+</div>
+</div>
+
+<!-- 3/31 -->
+<div class="day" id="d31">
+<div class="dh"><h2>3/31（二）輕鬆第一天</h2><div class="sub">前晚已到，今天精神不錯 ・下午3點 Airbnb check-in</div></div>
+<div class="tl">
+
+<div class="ti"><div class="tc">
+<div class="tt">上午</div>
+<div class="tn">進市區・寄行李・找東西吃</div>
+<div class="td">Uber 到市區（約30分鐘）。行李寄存推薦 STASHER（代碼 PROPERLI10 享9折）。不排景點，隨意散步、找冰淇淋。</div>
+</div></div>
+
+<div class="ti bk"><div class="tc bkc">
+<div class="tt">15:00 後 <span class="bb">已訂 Airbnb</span></div>
+<div class="tn">🏠 Airbnb Check-in</div>
+<div class="td"><strong>Sagrada Família 區 Airbnb</strong><br>5晚 TWD 51,702（CP代墊，3人分攤每人 TWD 17,234）</div>
+<a class="mb" href="https://www.google.com/maps?q=41.4088,2.1743" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>地圖</a>
+</div></div>
+
+<div class="ti bk"><div class="tc bkc">
+<div class="tt">15:15 <span class="bb">Brenda 已訂</span></div>
+<div class="tn">⛪ 聖家堂 Sagrada Família</div>
+<div class="td"><strong>僅 Brenda 入場</strong>。2026年是高第逝世百年，耶穌基督塔預計6月啟用，意義特別。<br>CP＋Crista 可在聖家堂周邊晃、拍外觀、吃冰淇淋。</div>
+<a class="mb" href="https://www.google.com/maps?q=41.4036,2.1744" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>地圖</a>
+<div class="tags"><span class="tag tw">Brenda only</span></div>
+</div></div>
+
+<div class="ti hl"><div class="tc hlc">
+<div class="tt">21:00 / 21:30 🌟 免費！今年最後一晚！</div>
+<div class="tn">聖家堂受難立面燈光音樂秀</div>
+<div class="td"><strong>什麼是「受難立面」？</strong><br>聖家堂有三個立面，每一面講不同的故事。受難立面（Passion Façade）面向西邊（Carrer de Sardenya 那側），上面的雕塑講述耶穌從最後晚餐到被釘十字架的故事。雕塑風格故意粗獷、稜角分明，跟另一面精緻的誕生立面形成強烈對比。<br><br><strong>燈光秀做什麼？</strong><br>用大型音樂光雕投影在受難立面上，讓石頭雕塑「活過來」，配上音樂和旁白，25分鐘講完耶穌受難的故事。站在教堂外面的廣場上免費看，不需入場。<br><br>⚠️ 量力而為，如果太累可以跳過。</div>
+<a class="mb" href="https://www.google.com/maps?q=41.4032,2.1753" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>受難立面位置</a>
+<div class="tags"><span class="tag ta">高第百年</span><span class="tag tw">自選</span></div>
+</div></div>
+
+</div>
+</div>
+
+<!-- 4/1 -->
+<div class="day" id="d01">
+<div class="dh"><h2>4/1（三）達利博物館日</h2><div class="sub">Figueres 一日遊 ・回程可選擇停 Girona</div></div>
+<div class="tl">
+
+<div class="ti bk"><div class="tc bkc">
+<div class="tt">09:32 → 10:31 <span class="bb">已訂 Trainline</span></div>
+<div class="tn">🚂 Barcelona-Sants → Figueres-Vilafant</div>
+<div class="td"><strong>Renfe PNR: 9YT7PK</strong>｜車票 112.8€ CP代墊｜09:15 前到月台</div>
+<a class="mb" href="https://www.google.com/maps?q=41.3791,2.1398" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Barcelona-Sants</a>
+<div class="tags"><span class="tag tm">火車59分</span><span class="tag tw">3人</span></div>
+</div></div>
+
+<div class="trv">🚶 Figueres-Vilafant 車站 → 達利博物館步行約15分鐘</div>
+
+<div class="ti bk"><div class="tc bkc">
+<div class="tt">12:00 <span class="bb">已訂 官方</span></div>
+<div class="tn">🎨 達利劇院博物館</div>
+<div class="td"><strong>門票 55.5€ CP代墊</strong>｜9:30~18:00（4月起提早開門）<br>24個展廳。達利本人說：不要按固定路線走。<br>💡 必看作品請看「🎨 必看」分頁</div>
+<a class="mb" href="https://www.google.com/maps?q=42.2668,2.9605" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>達利博物館</a>
+<div class="tags"><span class="tag ta">藝術</span><span class="tag tw">3人</span></div>
+</div></div>
+
+<div class="ti bk"><div class="tc bkc">
+<div class="tt">17:35 → 18:30 <span class="bb">已訂 Basic票（不可退改）</span></div>
+<div class="tn">🚂 回程 Figueres → Barcelona-Sants</div>
+<div class="td"><strong>PNR: 9YT7PK</strong>｜16:30 離開博物館，走15分鐘到車站</div>
+</div></div>
+
+</div>
+
+<!-- GIRONA OPTION -->
+<div class="choice-box">
+<h4>🤔 要不要放棄回程票，改停 Girona（赫羅納）？</h4>
+<p><strong>代價</strong>：放棄已訂的 17:35 回程票（Basic票不可退改），另買兩段票：Figueres→Girona（約7~12€/人）＋ Girona→Barcelona（約10~15€/人）。3人額外花費約 51~81€。<br><br><strong>收穫</strong>：一座有2000年歷史的中世紀城市＋米其林三星冰淇淋。如果去，建議在 Girona 停留 1.5~2小時，傍晚回到巴塞隆納。<br><br>⚠️ 大家一起討論決定！以下是 Girona 值得看的東西👇</p>
+</div>
+
+<div class="st">🏘️ Girona 如果去的話</div>
+
+<div class="sb">
+<h3>Girona 是什麼地方？</h3><div class="wiki-img" data-file="Pont_de_les_Peixateries_Velles.jpg" data-label="Girona"><a href="https://commons.wikimedia.org/wiki/File:Pont_de_les_Peixateries_Velles.jpg" target="_blank" class="img-link" title="在 Wikimedia Commons 查看原圖"><div class="img-loading">Girona 彩色房屋與魚市場橋</div></a></div>
+<p>一座比巴塞隆納小很多但美得不像話的中世紀城市，距巴塞隆納高鐵僅40分鐘。有2000年歷史，被圍攻過25次（羅馬人、摩爾人、拿破崙都來過），所以城牆特別堅固。《權力遊戲》第六季在這裡大量取景（布拉佛斯城就是 Girona）。近年因為世界最佳餐廳 El Celler de Can Roca 在這裡而成為美食聖地。</p>
+</div>
+
+<div class="ib">
+<h4>Girona 必看（步行1.5小時可全部走完）</h4>
+<p>
+<strong>🏛 赫羅納大教堂</strong>：爬90級巴洛克大階梯（《權力遊戲》Cersei 受罰的場景）。教堂擁有全世界第二寬的中殿，僅次於梵蒂岡。門票 7.50€。<br><br>
+<strong>🌈 奧尼亞爾河彩色房屋</strong>：河岸邊粉紅、橙、黃色的房子倒映在水面上，Girona 最經典的畫面。從艾菲爾橋（Pont de les Peixateries Velles，對，就是設計艾菲爾鐵塔的那個人蓋的）上拍最美。<br><br>
+<strong>✡️ 猶太區 El Call</strong>：歐洲保存最完整的中世紀猶太區之一。El Call 來自希伯來語「kahal」（社區）。12世紀開始發展，Girona 曾是中世紀歐洲最重要的猶太神秘主義學派（卡巴拉）中心之一。1492年所有猶太人被驅逐後，這些窄巷和石牆就這樣凍結在時間裡。<br><br>
+<strong>🏰 城牆漫步</strong>：免費！沿著古城牆走2公里，360度俯瞰全城紅屋頂。
+</p>
+</div>
+
+<div class="rest-card">
+<h5>🍦 Rocambolesc 冰淇淋</h5>
+<div class="rest-meta">📍 Carrer de Santa Clara 50, 17001 Girona ・ 週三 11:00~23:00</div>
+<p>米其林三星餐廳 El Celler de Can Roca 最小的弟弟 Jordi Roca 開的冰淇淋店。裝潢像走進《乘克力冒險工廠》，紅白條紋管線、卡通風格。用有機牧場牛奶、馬達加斯加香草、當季水果。選軟冰淇淋（香草或巧克力），再從35種 toppings 自由搭配。一份約 6€。</p>
+<div class="must-order">🌟 必點：軟冰淇淋＋棉花糖＋蜂蜜石頭＋當季水果</div>
+<a class="mb" href="https://www.google.com/maps?q=41.9831,2.8249" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Rocambolesc</a>
+</div>
+
+<!-- 4/2 -->
+</div>
+<div class="day" id="d02">
+<div class="dh"><h2>4/2（四）聖週四 Jueves Santo</h2><div class="sub">紀念「最後的晚餐」・商店正常營業・晚間血之苦路遊行</div></div>
+
+<div class="sb">
+<h3>📖 聖週四紀念什麼？</h3>
+<p><strong>最後的晚餐</strong>：耶穌在被逮捕前的最後一餐，與12位門徒共進晚餐。席間他預言了自己的死亡，並設立了<span class="term" title="天主教最核心的儀式：麵包代表耶穌的身體，葡萄酒代表他的血。至今每次彌撒都會重現這個儀式。">聖餐禮</span>（麵包代表身體，葡萄酒代表血）。這是基督教最核心儀式的起源。<br><br>巴塞隆納的聖週四白天平靜，傍晚開始，<span class="term" title="cofradía：宗教兄弟會。有些可追溯到13世紀，原本是行業互助會（麵包師、水手等），會員世代相傳，全年準備聖週遊行。">兄弟會（cofradía）</span>的遊行隊伍走上街頭，用蠟燭、鼓聲和聖像，在中世紀街道上重現耶穌生命最後的旅程。</p>
+</div>
+<div class="ref-box">
+<strong>🔗 聖週遊行即時資訊</strong>
+<p>2026 官方時間表持續更新中，到巴塞隆納後建議再確認一次：</p>
+<a class="ref-link" href="https://www.webarcelona.net/barcelona-events/easter-processions-barcelona" target="_blank">📋 2026 遊行總表（最新）</a>
+</div>
+
+
+<div class="tl">
+
+<div class="ti bk"><div class="tc bkc">
+<div class="tt">11:00 <span class="bb">行程內</span></div>
+<div class="tn">🏥 聖十字醫院 Sant Pau Recinte Modernista</div>
+<div class="td"><strong>什麼是 Modernisme（現代主義）？</strong><br>19世紀末到20世紀初加泰隆尼亞獨有的藝術運動，相當於法國的新藝術（Art Nouveau）。高第是最有名的代表，但設計這間醫院的 Domènech i Montaner 是他最大的競爭對手。兩人在同一條街上蓋了兩棟世界遺產互別苗頭。<br><br>這座醫院的彩色馬賽克和花園比高第的作品更精緻細膩。</div>
+<a class="mb" href="https://www.google.com/maps?q=41.4137,2.1744" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Sant Pau</a>
+<div class="tags"><span class="tag ta">世界遺產</span></div>
+</div></div>
+
+<div class="ti bk"><div class="tc bkc">
+<div class="tt">14:00 <span class="bb">CP工作</span></div>
+<div class="tn">📱 CP 直播 1小時</div>
+<div class="td">Brenda＋Crista 自由活動</div>
+</div></div>
+
+<div class="ti bk"><div class="tc bkc">
+<div class="tt">16:00 <span class="bb">行程內</span></div>
+<div class="tn">🦎 奎爾公園 Park Güell</div>
+<div class="td">2026年是奎爾公園開放100週年！<br>高第用 <span class="term" title="trencadís：高第招牌的碎磁磚馬賽克技法。把碎掉的彩色磁磚、玻璃、陶瓷碎片重新拼貼成有機的圖案。奎爾公園的蜥蜴和波浪長椅就是用這個技法做的。">trencadís</span>（碎磁磚馬賽克）做的蜥蜴和波浪長椅是這裡最上鏡的作品。<br>⚠️ 務必提前線上購票！</div>
+<a class="mb" href="https://www.google.com/maps?q=41.4145,2.1527" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>奎爾公園</a>
+<div class="tags"><span class="tag ta">高第百年</span></div>
+</div></div>
+
+<div class="trv">🚇 奎爾公園→哥德區（地鐵L3 Lesseps→Liceu）約30分鐘。不趕，慢慢逛到18:00出發就好</div>
+
+<div class="ti"><div class="tc">
+<div class="tt">18:00→20:30 🍷</div>
+<div class="tn">哥德區散步＋晚餐</div>
+<div class="td"><strong>不用趕！</strong>聖週四晚間只有 21:00 的血之苦路（Vía Crucis de la Sang）。Bona Mort 遊行在枝主日（3/29，我們還沒到）和受難日（4/3）才有。<br><br>所以 Park Güell 可以慢慢逛，18:00 搭地鐵下山，到哥德區散步吃東西，20:45 到 Plaça del Pi 卡位看 21:00 的遊行。</div>
+
+<div class="wb"><strong>🍽 推薦晚餐路線</strong>
+<p>地鐵 L3 Lesseps → Liceu（30分鐘）→ 出站就是 La Rambla → 走進哥德區 → 先到 <strong>El Xampanyet</strong>（19:00開門前到！）喝杯自釀 cava 配章魚，或到 <strong>La Alcoba Azul</strong> 吃 tostas → 20:45 步行到 Plaça del Pi 卡位。</p></div>
+
+<a class="mb" href="https://www.google.com/maps?q=41.3819,2.1762" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>El Xampanyet</a>
+<a class="mb" href="https://www.google.com/maps?q=41.3827,2.1753" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>La Alcoba Azul</a>
+<div class="tags"><span class="tag tf">晚餐</span><span class="tag tw">3人</span></div>
+</div></div>
+
+<div class="ti hl"><div class="tc hlc">
+<div class="tt">21:00→22:30 🌟 血之苦路 Vía Crucis de la Sang</div>
+<div class="tn">巴塞隆納最古老的聖週傳統</div>
+<div class="td"><strong>什麼是「苦路」（Via Crucis）？</strong><br>模擬耶穌背負十字架從審判地走到刑場的14站路程。每一站代表一個事件：跌倒、遇見母親、被幫忙背十字架、擦去臉上的血汗、被釘上十字架......隊伍在每一站停下祈禱。<br><br><strong>什麼是「Sang」（血）？</strong><br>組織這場遊行的是「至聖基督寶血皇家大兄弟會」（Real e Ilustre Archicofradía de la Purísima Sang de Nostre Senyor Jesucrist），成立於中世紀，是巴塞隆納最古老的兄弟會之一。「Sang」在加泰語是「血」，指基督為人類犧牲流下的血。<br><br><strong>看什麼？</strong>深色長袍的兄弟會成員手持十字架和蠟燭，在完全安靜的夜裡緩步行進。沒有音樂，只有腳步聲和祈禱聲迴盪在石板路上。</div>
+
+<div class="wb"><strong>📍 9點到哪裡？</strong>
+<p>20:45 前到 <strong>Plaça del Pi</strong>（Pi 廣場）卡位。遊行從旁邊的 <strong>Santa Maria del Pi 大教堂</strong>出發。站在教堂正門口可以看聖像被抬出的震撼一刻。</p></div>
+
+<div class="wb"><strong>📍 最精彩在哪裡？</strong>
+<p>遊行穿過 <strong>Carrer del Call</strong>（中世紀猶太區窄巷）的那一段最有氛圍。蠟燭光影在窄巷石牆上的效果非常戲劇性。如果腿力夠，從 Plaça del Pi 看完出發後，<strong>抄捷徑走到 Plaça de Sant Jaume</strong> 等遊行到。</p></div>
+
+<div class="rb"><span class="rl">路線</span><br>
+<strong>Plaça del Pi（出發）</strong>→ Sant Josep Oriol → Palla → Banys Nous → <strong>Carrer del Call（最窄最有氛圍）</strong>→ <strong>Plaça de Sant Jaume（精彩）</strong>→ Bisbe → Pietat → Pla de la Seu → <strong>Plaça Nova</strong>→ 回 Plaça del Pi</div>
+
+<a class="mb" href="https://www.google.com/maps?q=41.3823,2.1738" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>9點到這：Plaça del Pi</a>
+<a class="mb" href="https://www.google.com/maps?q=41.3826,2.1770" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>最精彩：Sant Jaume</a>
+<div class="tags"><span class="tag te">聖週遊行</span><span class="tag tw">3人</span></div>
+</div></div>
+
+</div>
+
+<div class="st">🍽 4/2 其他晚餐選擇</div>
+<div class="rest-card">
+<h5>La Alcoba Azul</h5>
+<div class="rest-meta">📍 Carrer de Quintana 5（El Call 猶太區內）・約 19:00~00:00</div>
+<p>就在 Carrer del Call 附近！看完血之苦路遊行走過來剛好。藏在哥德區深處的小酒吧，專做 tostas（厚片鄉村麵包配各種 toppings）。當地人反覆回來吃的那種店。</p>
+<div class="must-order">🌟 必點：sobrassada（馬約卡島豬肉醬）tosta、烤蔬菜 tosta、配一杯 cava</div>
+<a class="mb" href="https://www.google.com/maps?q=41.3827,2.1753" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>地圖</a>
+</div>
+</div>
+
+<!-- 4/3 -->
+<div class="day" id="d03">
+<div class="dh"><h2>4/3（五）耶穌受難日 🔴 全國假日</h2><div class="sub">聖週最盛大的一天・三場遊行在大教堂前匯合</div></div>
+
+<div class="sb">
+<h3>📖 為什麼今天是聖週最重要的一天？</h3>
+<p>耶穌受難日（Viernes Santo）紀念耶穌被釘十字架並死去。在所有基督教傳統中，這是最沉重、最肅穆的一天。<br><br>西班牙人用一種全世界獨一無二的方式來紀念：把教堂裡珍藏的聖像（<span class="term" title="Paso：巨大的木雕花車，上面的聖像描繪基督受難或聖母悲痛。許多雕像出自文藝復興和巴洛克大師之手，是真正的無價藝術品，每年只有聖週這一次離開教堂。">paso</span>，聖轎）抬上街頭，讓城市變成露天劇場。聖像被抬出教堂的那一刻叫做 <span class="term" title="Salida：聖像離開教堂的瞬間。這是全年唯一一次聖像離開它的「家」，對兄弟會成員來說是最神聖的時刻。">salida</span>（出發），是全年最神聖的時刻。<br><br><strong>巴塞隆納的特殊背景</strong>：這座城市的遊行融合了加泰隆尼亞本地傳統和安達盧西亞（西班牙南部）移民帶來的風格。1960到70年代大量安達盧西亞人移居巴塞隆納，把塞維亞的遊行文化帶了過來。你今天看到的，是兩種文化交融的獨特產物。<br><br><strong>今天有三場遊行，從不同教堂出發，走不同路線，約晚上8:30在大教堂前匯合。那個瞬間是整個聖週最壯觀的畫面。</strong></p>
+</div>
+
+<div class="ab">⚠️ <strong>假日注意</strong>：大部分商店銀行關閉。觀光區餐廳多數營業但要訂位。地鐵正常，部分公車改道。</div>
+<div class="ref-box">
+<strong>🔗 受難日遊行參考資料（到現場可隨時查）</strong>
+<p>以下連結有完整路線和即時更新，建議收藏到手機：</p>
+<a class="ref-link" href="https://www.webarcelona.net/barcelona-events/easter-processions-barcelona" target="_blank">📋 2026 遊行總表（持續更新）</a>
+<a class="ref-link" href="https://www.barcelonaenhorasdeoficina.com/viernes-santo-procesion-barcelona/" target="_blank">🗺 受難日三場遊行詳細街道路線</a>
+<a class="ref-link" href="https://www.hcchotels.com/en/blog/holy-week-barcelona-2026-plans-guide/" target="_blank">📖 HCC Hotels 2026 聖週完整指南</a>
+</div>
+
+
+<div class="tl">
+
+<div class="ti hl"><div class="tc hlc">
+<div class="tt">15:00 🌟 ❶</div>
+<div class="tn">勒班陀基督朝拜＋七言佈道</div><div class="wiki-img" data-search="Cristo Lepanto catedral Barcelona crucifijo" data-label="CristoLepanto"><div class="img-loading">勒班陀基督</div></div>
+<div class="td"><strong>勒班陀基督（Cristo de Lepanto）是什麼？</strong><br>大教堂最珍貴的聖物。據傳這尊基督像在1571年的勒班陀海戰中隨西班牙艦隊出征。傳說戰鬥中基督像為了閃避一顆砲彈而彎曲了身體，所以至今雕像是歪斜的。不管傳說真假，這尊像平時不輕易展示。<br><br><strong>七言佈道</strong>是神父講解耶穌在十字架上的最後7句話，每句代表一個主題（寬恕、痛苦、託付、完成......）。即使聽不懂西語，儀式的肅穆感就很震撼。看的時候注意觀察雕像歪斜的身體。約1小時。</div>
+<div class="wb"><strong>📍 15:00 到哪裡？</strong><p>巴塞隆納大教堂正門（Pla de la Seu），有大階梯的那個廣場。</p></div>
+<a class="mb" href="https://www.google.com/maps?q=41.3840,2.1762" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>大教堂</a>
+</div></div>
+
+<div class="ti"><div class="tc">
+<div class="tt">16:00</div>
+<div class="tn">🍽 哥德區吃早晚餐</div>
+<div class="td">假日餐廳要訂位！推薦在 Plaça del Pi 或 Banys Nous 附近用餐。吃飽才有體力看到晚上11點。</div>
+</div></div>
+
+<div class="ti hl"><div class="tc hlc">
+<div class="tt">17:00→23:00 🌟🌟🌟 ❷</div>
+<div class="tn">遊行① Gran Poder y Macarena</div><div class="wiki-img" data-search="Virgen Esperanza Macarena Sevilla basilica" data-label="Macarena"><div class="img-loading">希望聖母 Macarena</div></div>
+<div class="td"><strong>這個兄弟會的故事</strong><br>1965年，一群住在巴塞隆納的安達盧西亞移民思念家鄉塞維亞的 Macarena 聖母，於是在巴塞隆納創立了這個兄弟會。他們把南方最華麗的遊行傳統帶到了加泰隆尼亞。<br><br><strong>看什麼？</strong><br>🟣 <strong>兩座聖像</strong>：背負十字架的全能耶穌＋淚流滿面的希望聖母 Macarena。聖母像戴金冠，面頰有晶瑩眼淚。<br>🟣 <strong>Costaleros</strong>（<span class="term" title="costaleros：藏在聖轎底下的抬轎者。20~40人用肩膀扛起超過一噸重的花車。看不到臉，只看到一排腳。領班用金屬敲擊器（llamador）發信號：起步、轉彎、停。">抬轎者</span>）：藏在聖轎底下，40人扛一噸重。教堂門太矮，他們必須跪著抬出去。<br>🟣 <strong>苦修者</strong>：穿紫黑色長袍＋尖帽。<br>🟣 <strong>鼓樂隊</strong>：銅管和鼓的緩慢進行曲引導步伐。</div>
+
+<div class="wb"><strong>📍 17:00 到哪裡？</strong><p><strong>Plaça Sant Agustí</strong>（Sant Agustí 教堂前）看 salida（聖像出發）。</p></div>
+
+<div class="rb"><span class="rl">路線（約6小時）</span><br>
+<strong>Sant Agustí（17:00）</strong>→Hospital→<strong>La Rambla</strong>→Santa Ana→Portal de l'Àngel→Arcs→Plaça Nova→<strong>大教堂前（約20:30）</strong>→Boters→Pi→Plaça del Pi→Cardenal Casañas→Boqueria→Hospital→Sant Agustí（~23:00）</div>
+<a class="mb" href="https://www.google.com/maps?q=41.3802,2.1722" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Sant Agustí</a>
+</div></div>
+
+<div class="ti hl"><div class="tc hlc">
+<div class="tt">18:00 🌟🌟 ❸</div>
+<div class="tn">遊行② 苦痛聖母 Angustias</div>
+<div class="td"><strong>全省唯一安達盧西亞式肩扛遊行</strong><br>18世紀苦痛聖母像：聖母懷抱從十字架卸下的耶穌遺體。2026年首度展示塞維亞新製金箔燭台。大主教在大教堂前親迎。進出教堂時 costaleros 跪著通過（門太矮）。</div>
+<div class="wb"><strong>📍 18:00 到哪裡？</strong><p>從 Sant Agustí 步行5分鐘到 <strong>Sant Jaume 教堂</strong>（Carrer Ferran 28）。</p></div>
+<a class="mb" href="https://www.google.com/maps?q=41.3813,2.1755" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Sant Jaume</a>
+</div></div>
+
+<div class="ti hl"><div class="tc hlc">
+<div class="tt">~19:00 🌟 ❹</div>
+<div class="tn">遊行③ 善終基督 Bona Mort</div>
+<div class="td">從 Santa Anna 教堂出發（跟4/2同一個兄弟會，今天走不同路線）。</div>
+<a class="mb" href="https://www.google.com/maps?q=41.386,2.1717" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Santa Anna</a>
+</div></div>
+
+<div class="ti hl"><div class="tc hlc">
+<div class="tt">~20:30 🌟🌟🌟🌟🌟 ❺ 最・高・潮</div>
+<div class="tn">三場遊行大教堂前匯合！</div>
+<div class="td"><strong>⭐ 整個聖週最壯觀的一刻 ⭐</strong><br>三支來自不同方向的隊伍在大教堂前聚首。大主教迎接苦痛聖母。燭光、鼓聲、香火在中世紀建築前匯聚。<br><br>如果聖週只能看一個畫面，就是這個。</div>
+<div class="wb"><strong>📍 19:30 就該到！</strong><p><strong>Avinguda de la Catedral</strong>（大教堂正前方大道）。站在大教堂正門對面，面向教堂。三支隊伍從左右匯入。<br>備選：<strong>Plaça Nova</strong>（旁邊廣場），人稍少但一樣看得到。</p></div>
+<a class="mb" href="https://www.google.com/maps?q=41.3843,2.1758" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>⭐最佳位置：大教堂前</a>
+<a class="mb" href="https://www.google.com/maps/dir/Pla%C3%A7a+de+Sant+Agust%C3%AD+Barcelona/Carrer+de+Ferran+28+Barcelona/Pla%C3%A7a+del+Pi+Barcelona/Cathedral+of+Barcelona" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>全部地點步行路線</a>
+</div></div>
+
+</div>
+
+<div class="st">📋 4/3 行動路線總整理</div>
+<div class="ib"><p>
+<strong>15:00</strong> → 大教堂看勒班陀基督<br>
+<strong>16:00</strong> → 哥德區吃早晚餐（要訂位！）<br>
+<strong>17:00</strong> → 走8分鐘到 Sant Agustí 看遊行①出發<br>
+<strong>18:00</strong> → 走5分鐘到 Ferran 看遊行②出發<br>
+<strong>19:30</strong> → 回大教堂前卡位（走5分鐘）<br>
+<strong>20:30</strong> → 三場遊行匯合 ⭐<br>
+<strong>22:30後</strong> → 哥德區酒吧喝一杯收尾
+</p></div>
+
+<div class="st">🍽 4/3 餐廳建議</div>
+<div class="rest-card">
+<h5>Bar la Plata</h5>
+<div class="rest-meta">📍 Carrer de la Mercè 28（離大教堂走路5分鐘）・12:00~15:15, 18:00~23:00（週日休）</div>
+<p>1945年開業的極小 tapas 吧，菜單只有4樣東西。Anthony Bourdain、Jamie Oliver 都來過。假日能不能開要碰運氣，可以先過去看看。</p>
+<div class="must-order">🌟 必點：炸小魚（pescadito frito）＋番茄沙拉＋一杯白酒。就這三樣，完美。</div>
+<a class="mb" href="https://www.google.com/maps?q=41.3799,2.1790" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>地圖</a>
+</div>
+
+<div class="rest-card">
+<h5>El Xampanyet</h5>
+<div class="rest-meta">📍 Carrer de Montcada 22（El Born 區）・12:00~15:30, 19:00~23:00（週一休）</div>
+<p>家族經營的經典 tapas 吧，以自釀 <span class="term" title="Cava：加泰隆尼亞自產的氣泡酒，用跟法國香檳一樣的傳統方法釀造（瓶中二次發酵），但價格只有香檳的1/3。在巴塞隆納不要點香檳，要點 cava！">cava</span> 聞名。氣氛超熱鬧。不接受訂位，19:00開門前到。</p>
+<div class="must-order">🌟 必點：章魚（pulpo）＋ chorizo 蛋餅（tortilla）＋自釀 cava</div>
+<a class="mb" href="https://www.google.com/maps?q=41.3849,2.1814" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>地圖</a>
+</div>
+</div>
+
+<!-- 4/4 -->
+<div class="day" id="d04">
+<div class="dh"><h2>4/4（六）聖週六 自由日</h2><div class="sub">商店正常營業 ・ 最適合觀光購物的一天</div></div>
+
+<div class="sb">
+<h3>📖 聖週六是什麼日子？</h3>
+<p>聖週六（Sábado Santo）是耶穌死後、復活前的「等待日」。在神學上，這一天耶穌的靈魂降到陰間拯救亡者。對當地人來說，這天相對平靜，大家會去市場採購隔天復活節家庭聚餐的食材。商店全部正常營業，是你購物和觀光的最佳時機。</p>
+</div>
+
+<div class="tl">
+
+<div class="ti"><div class="tc">
+<div class="tt">10:00</div>
+<div class="tn">🏰 Torre Bellesguard（貝爾斯加德）</div><div class="wiki-img" data-file="BellesguardI.JPG" data-label="Bellesguard"><a href="https://commons.wikimedia.org/wiki/File:BellesguardI.JPG" target="_blank" class="img-link" title="在 Wikimedia Commons 查看原圖"><div class="img-loading">Torre Bellesguard</div></a></div>
+<div class="td"><strong>高第最私人、最不為人知的作品</strong><br><br>這棟建築像一座中世紀城堡，線條筆直，跟你看過的所有曲線奔放的高第完全不同。名字在加泰語裡是「美麗的景色」（Bella + Guard）。<br><br>業主給了高第完全的創作自由，唯一限制是尊重旁邊中世紀國王行宮遺跡。這裡曾是巴塞隆納家族最後一位國王馬丁一世的行宮（15世紀），高第在花園裡保留了宮殿殘跡。<br><br>高第在這裡實驗了後來用在聖家堂的結構技法，所以 Bellesguard 可以說是聖家堂的「實驗場」。<br><br><strong>門票 9€ 含語音導覽。週六11:00英文導覽。約1小時＋花園。屋頂360度全景。</strong><br>2026年4月第一本 Bellesguard 專書發表。</div>
+<a class="mb" href="https://www.google.com/maps?q=41.4096,2.1319" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Bellesguard</a>
+<div class="tags"><span class="tag ta">高第百年</span><span class="tag tw">3人</span></div>
+</div></div>
+
+<div class="trv">🚶 下山→Sarrià 午餐10分鐘→回市中心 Uber/地鐵 30分鐘</div>
+
+<div class="ti"><div class="tc">
+<div class="tt">12:00~14:00</div>
+<div class="tn">🏘️ Sarrià 老街區午餐</div>
+<div class="td">保留小鎮感的巷弄。糕餅店的 <span class="term" title="Mona de Pascua：加泰隆尼亞復活節傳統蛋糕，教父母送教子女的禮物。現代版已進化成超浮誇巧克力雕塑藝術品。光看糕餅店櫥窗就是免費藝術展。">Mona de Pascua</span> 復活節巧克力櫥窗會讓你停不下腳。</div>
+<a class="mb" href="https://www.google.com/maps?q=41.3994,2.1228" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Sarrià</a>
+</div></div>
+
+<div class="ti bk"><div class="tc bkc">
+<div class="tt">14:30~18:00 <span class="bb">Brenda 行程</span></div>
+<div class="tn">🏛 Brenda: Casa Milà + Casa Batlló</div>
+<div class="td"><strong>兩棟都在 Passeig de Gràcia 上，走路5分鐘！</strong><br><br>
+<strong>14:30 Casa Milà / La Pedrera</strong>（Passeig de Gràcia 92）<br>高第設計的公寓大樓，外觀像海浪。屋頂的煙囪群像外星戰士。約1.5小時。<br><br>
+<strong>16:15 Casa Batlló</strong>（Passeig de Gràcia 43）<br>高第改造的住宅，外觀像龍鱗。2樓有百年特展「Beyond the Façade」（United Visual Artists 創作，探索生命循環，展到5/30）。約1.5小時。<br><br>
+<strong>同一時間 CP＋Crista</strong>：Passeig de Gràcia 逛街、看 Mona de Pascua 巧克力櫥窗、逛 Casa Batlló 官方商店 Simbolic（不用門票免費進！）。最後3人會合。</div>
+<a class="mb" href="https://www.google.com/maps?q=41.3953,2.1620" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Casa Milà</a>
+<a class="mb" href="https://www.google.com/maps?q=41.3917,2.1650" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Casa Batlló</a>
+<div class="tags"><span class="tag tw">Brenda</span><span class="tag ta">高第百年</span></div>
+</div></div>
+
+<div class="ti"><div class="tc">
+<div class="tt">18:00~19:30</div>
+<div class="tn">🥂 3人會合：fer el vermut！</div>
+<div class="td"><strong>什麼是 fer el vermut？</strong><br>巴塞隆納人的生活儀式。午餐或晚餐前來一杯 <span class="term" title="Vermut/苦艾酒：用白酒加各種草本植物（苦艾草、肉桂、柑橘皮等）浸泡的加烈酒。味道微苦微甜。巴塞隆納人在午餐前喝一杯配橄欖和薯片，這個儀式叫 fer el vermut。">vermut</span>（苦艾酒），配橄欖和薯片，跟朋友聊天。這不只是喝酒，這是一種「慢下來享受人生」的態度。<br><br>或者喝 <span class="term" title="Cava：加泰隆尼亞的氣泡酒。用跟香檳一樣的傳統方法釀造（瓶中二次發酵），但產自加泰隆尼亞的 Penedès 地區。價格只有香檳的1/3，品質同樣出色。在巴塞隆納，點 cava 比點香檳更有品味。">cava</span>（加泰隆尼亞氣泡酒）慶祝你們在巴塞隆納的最後一晚！</div>
+</div></div>
+
+<div class="ti hl"><div class="tc hlc">
+<div class="tt">22:00 🌟 自選</div>
+<div class="tn">復活節守夜彌撒 Easter Vigil</div>
+<div class="td"><strong>為什麼特別？</strong>整個基督教禮儀年曆中最重要的彌撒。在漆黑的夜裡，教堂外先點燃聖火（代表基督的光），然後火焰一支蠟燭傳一支蠟燭傳進漆黑的教堂，直到整座教堂被燭光照亮。象徵從黑暗走向光明、從死亡走向復活。<br><br><strong>大教堂，21:30開門。</strong>非天主教徒歡迎，不要領聖餐。</div>
+<div class="db">👗 <strong>穿著</strong>：不需全黑。長褲或及膝裙，肩膀遮蓋（帶薄外套/披肩）。避免短褲、細肩帶、拖鞋。</div>
+<a class="mb" href="https://www.google.com/maps?q=41.3840,2.1762" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>大教堂</a>
+</div></div>
+
+</div>
+
+<div class="st">🍽 4/4 餐廳建議</div>
+<div class="rest-card">
+<h5>Bodega La Puntual（El Born 區）</h5>
+<div class="rest-meta">📍 Carrer de Montcada 22・12:00~00:00</div>
+<p>正統加泰隆尼亞小酒館，海鮮和章魚出名。鄰里酒吧感。</p>
+<div class="must-order">🌟 必點：pulpo a la gallega（加利西亞式章魚）＋patatas bravas＋cava</div>
+<a class="mb" href="https://www.google.com/maps?q=41.3851,2.1814" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>地圖</a>
+</div>
+</div>
+
+<!-- 4/5 -->
+<div class="day" id="d05">
+<div class="dh"><h2>4/5（日）復活節→瓦倫西亞</h2><div class="sub">退房・火車前往下一站</div></div>
+<div class="tl">
+<div class="ti"><div class="tc">
+<div class="tt">08:00~09:30</div>
+<div class="tn">退房＋早餐</div>
+<div class="td">復活節週日多數商店關門。附近找營業的咖啡廳。</div>
+</div></div>
+<div class="ti bk"><div class="tc bkc">
+<div class="tt">10:15→13:13 <span class="bb">已訂 Carol</span></div>
+<div class="tn">🚂 Barcelona→Valencia</div>
+<div class="td"><strong>3人 196.44€ CP代墊</strong>｜09:45 前到 Barcelona-Sants</div>
+<a class="mb" href="https://www.google.com/maps?q=41.3791,2.1398" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Sants</a>
+</div></div>
+<div class="ti bk"><div class="tc bkc">
+<div class="tt">Check-in <span class="bb">已訂 Booking</span></div>
+<div class="tn">🏨 Exe Rey Don Jaime・Valencia</div>
+<div class="td">Valencia 市區｜三人房 618€（4/3到店付）</div>
+<a class="mb" href="https://www.google.com/maps?q=39.4567,-0.3350" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>飯店</a>
+</div></div>
+</div>
+</div>
+
+<!-- 文化 -->
+<div class="day" id="culture">
+<div class="dh"><h2>📖 聖週遊行文化</h2><div class="sub">看懂遊行，你需要知道這些</div></div>
+
+<div class="sb">
+<h3>聖週遊行怎麼來的？</h3>
+<p>中世紀歐洲大瘟疫後，大量人口死亡，人們對教會失去信心。教會為了重新凝聚信眾，開始舉辦街頭遊行，把耶穌受難故事從教堂搬到街上，用視覺和情感的衝擊力讓百姓重新感受信仰。<br><br>16世紀天特大公會議（Concilio de Trento）進一步推動遊行，認為這是對當時識字率極低的百姓最好的福傳方式。從此遊行成為西班牙聖週核心傳統。</p>
+</div>
+
+<div class="ib">
+<h4>Cofradía 兄弟會</h4>
+<p>每場遊行都由 cofradía（宗教兄弟會）組織。有些追溯到13世紀，原本是麵包師、水手、銀匠等行業的互助會。會員全年準備：維護聖像、排練、申請路線、聘樂隊。很多家庭世代都是同一個兄弟會的成員。這不只是宗教，是社區幾百年來的集體身份。</p>
+</div>
+
+<div class="ib">
+<h4>Paso 聖轎＋Costaleros 抬轎者</h4><div class="wiki-img" data-search="paso palio Virgen Semana Santa Sevilla noche" data-label="Paso"><div class="img-loading">Paso 聖轎</div></div><div class="wiki-img" data-search="costaleros portando paso Sevilla Semana Santa" data-label="Costaleros"><div class="img-loading">Costaleros 抬轎者</div></div>
+<p><strong>Paso</strong>：巨大木雕花車，上面的聖像出自文藝復興和巴洛克大師，是無價藝術品，每年只有聖週離開教堂。<br><br><strong>Costaleros</strong>：20~40人用肩膀扛一噸多。看不到臉，只看到一排腳。領班（capataz）用 llamador（金屬敲擊器）發信號。他們提前數週深夜排練，同步到聖像看起來像在自己走路。<br><br><strong>Salida</strong>：聖像離開教堂的瞬間，全年唯一一次。門太矮，costaleros 常常必須跪著把聖轎抬出去。這是最震撼的一刻。</p>
+</div>
+
+<div class="ib">
+<h4>Nazarenos 苦修者＋尖帽</h4><div class="wiki-img" data-file="SevillaNazarenoHSanRoque02.JPG" data-label="Nazarenos"><a href="https://commons.wikimedia.org/wiki/File:SevillaNazarenoHSanRoque02.JPG" target="_blank" class="img-link" title="在 Wikimedia Commons 查看原圖"><div class="img-loading">Nazarenos 苦修者</div></a></div>
+<p>穿長袍戴尖帽（capirote）。這個造型源自宗教裁判所，是匿名懺悔的象徵。錐形指向天空＝向上帝祈求寬恕。這是比美國任何仇恨團體早幾百年的西班牙傳統，兩者完全無關。不同兄弟會穿不同顏色。有些人扛木十字架或讓熱蠟滴在手上以示懺悔。</p>
+</div>
+
+<div class="ib">
+<h4>Saeta：如果遇到，是你的幸運</h4>
+<p>遊行突然停下，有人從陽台唱出即興的弗拉明戈祈禱歌（saeta），直接對聖像唱。全場鴉雀無聲。歌聲結束後爆發掌聲。在巴塞隆納不如安達盧西亞常見，遇到就是緣分。</p>
+</div>
+
+<div class="ib">
+<h4>Mantilla 黑紗女性</h4><div class="wiki-img" data-search="mantilla negra mujer Sevilla Semana Santa procesion" data-label="Mantilla"><div class="img-loading">Mantilla 黑紗</div></div>
+<p>沿途會看到女性（特別是老太太）戴精緻黑色蕾絲頭紗（mantilla），搭配黑色洋裝。這是對基督受難的哀悼傳統，很多 mantilla 是家族傳了好幾代的。畫面非常優雅。</p>
+</div>
+
+<div class="ib">
+<h4>當地人怎麼過聖週？</h4>
+<p>不是所有巴塞隆納人都虔誠。很多人把聖週當成春天假期，跟家人朋友聚餐、逛街、去海邊。加泰隆尼亞人比安達盧西亞人「冷靜」得多，遊行規模也小。但這反而讓你能在更親密的距離體驗遊行，不會像塞維亞那樣被人潮淹沒。<br><br>小朋友在遊行中也有角色：他們穿小版的苦修者服裝跟著隊伍走，是家族傳承的方式。有些苦修者會發糖果給路邊看遊行的小孩。</p>
+</div>
+
+<div class="ib">
+<h4>只有巴塞隆納才吃得到的</h4>
+<p>
+<strong>Pan con tomate</strong>：把熟番茄在烤麵包上磨碎，淋橄欖油撒鹽。超簡單但這是加泰隆尼亞靈魂食物。<br>
+<strong>Patatas bravas</strong>：每家的醬汁不同，是判斷店好不好的標準。<br>
+<strong>Crema Catalana</strong>：比法式焦糖布丁更早發明的加泰隆尼亞甜點，表面現場火槍烤。<br>
+<strong>Cava</strong>：加泰隆尼亞氣泡酒，用跟香檳一樣的方法釀但價格1/3。點 cava 比點香檳更有品味。<br>
+<strong>Vermut</strong>：午餐前的苦艾酒儀式（fer el vermut），配橄欖和薯片。
+</p>
+</div>
+</div>
+
+<!-- 美食 -->
+<div class="day" id="food">
+<div class="dh"><h2>🍽 聖週特色美食</h2><div class="sub">只有這個時節才吃得到</div></div>
+
+<div class="sb"><h3>為什麼聖週有特別的食物？</h3>
+<p>天主教四旬期（復活節前40天）不吃肉，所以聖週飲食以魚（特別是鱈魚）和甜食為主。這些不是觀光產物，是家庭代代相傳的食譜。</p></div>
+
+<div class="g2">
+<div class="fc"><span class="ei">🍞</span><div class="wiki-img" data-file="Torrija.jpg" data-label="Torrijas"><a href="https://commons.wikimedia.org/wiki/File:Torrija.jpg" target="_blank" class="img-link" title="在 Wikimedia Commons 查看原圖"><div class="img-loading">Torrija 聖週炸吐司</div></a></div><h5>Torrijas</h5><p>聖週代表甜點。厚片麵包泡牛奶裹蛋炸，撒肉桂糖粉。每家店都有。</p></div>
+<div class="fc"><span class="ei">🍩</span><div class="wiki-img" data-search="buñuelos viento fritos azúcar postre" data-label="Bunyols"><div class="img-loading">Bunyols de Vent</div></div><h5>Bunyols de Vent</h5><p>加泰版四旬期「風球」。輕盈炸麵團，中空撒糖粉，有時填奶油餡。</p></div>
+<div class="fc"><span class="ei">🐟</span><div class="wiki-img" data-search="bacalao horno ajo pimentón plato cocina" data-label="Bacalla"><div class="img-loading">Bacallà a la llauna</div></div><h5>Bacallà a la llauna</h5><p>加泰式烤鱈魚。蒜片辣椒橄欖油。波蓋利亞市場有各種鱈魚食材。</p></div>
+<div class="fc"><span class="ei">🎂</span><div class="wiki-img" data-search="mona pascua chocolate Barcelona" data-label="Mona"><div class="img-loading">Mona de Pascua</div></div><h5>Mona de Pascua</h5><p>復活節之星！超浮誇巧克力雕塑。糕餅店櫥窗就是免費藝術展。名店：Escribà、Hofmann。</p></div>
+<div class="fc"><span class="ei">🫘</span><div class="wiki-img" data-search="potaje garbanzos espinacas" data-label="Potaje"><div class="img-loading">Potaje de Garbanzos</div></div><h5>Potaje de Garbanzos</h5><p>鷹嘴豆＋菠菜＋鱈魚＋馬鈴薯＋水煮蛋。四旬期靈魂料理。</p></div>
+<div class="fc"><span class="ei">🧅</span><div class="wiki-img" data-search="calçots calcotada barbacoa cebolla Cataluña" data-label="Calcots"><a href="https://commons.wikimedia.org/wiki/File:Calçots.jpg" target="_blank" class="img-link" title="在 Wikimedia Commons 查看原圖"><div class="img-loading">Calçots 碳烤大蔥</div></a></div><h5>Calçotada</h5><p>碳烤大蔥沾 romesco 醬。4月是產季尾聲。郊區餐廳有套餐。</p></div>
+</div>
+</div>
+
+<!-- 必看 -->
+<div class="day" id="art">
+<div class="dh"><h2>🎨 必看作品</h2><div class="sub">達利博物館5大必看 × 高第百年</div></div>
+
+<div class="st">達利劇院博物館</div>
+
+<div class="ib"><h4>🚗 ❶ 雨中凱迪拉克 Rainy Cadillac（中央庭院）</h4><div class="wiki-img" data-search="Cadillac plujos Dali Figueres museum" data-label="DaliCadillac"><div class="img-loading">雨中凱迪拉克</div></div>
+<p>進門第一個看到。1941年凱迪拉克，車頂女王雕像，黑色輪胎柱環繞。<strong>投幣後車內下雨</strong>（準備硬幣！），雨打在假花和蝸牛上。達利說這是「給有錢人的計程車，讓他們在車裡也能淋雨」。<br>📸 二樓迴廊往下拍可拍到全景。</p></div>
+
+<div class="ib"><h4>💋 ❷ 乜韋斯特房間 Mae West Room</h4><div class="wiki-img" data-search="Mae West room lips sofa Dali Theatre Museum Figueres" data-label="MaeWest"><div class="img-loading">Mae West Room</div></div>
+<p>達利最著名的空間裝置！排隊也要看。地面層是一間「客廳」：紅色嘴唇沙發、壁爐鼻子、兩幅畫當眼睛、窗簾當頭髮。爬上後方小樓梯透過廣角透鏡往下看，所有家具變成好萊塢女星 Mae West 的巨大面孔！<br>📸 在樓上透鏡處拍才能拍出「臉」。排隊人多，到了快拍。</p></div>
+
+<div class="ib"><h4>🖼 ❸ 穹頂壁畫 Palace of the Wind</h4>
+<p>舞台上方的巨大天花板壁畫。達利和卡拉（妻子/繆思）腳底朝上飛升天際。站正中央仰頭看，會被吸入達利的超現實世界。<br>📸 站舞台正中央朝正上方拍。</p></div>
+
+<div class="ib"><h4>🥚 ❹ 屋頂巨蛋＋麵包牆（外觀）</h4>
+<p>巨蛋＝生命與變化。麵包牆來自達利說的「麵包是最超現實的日常物品」。<br>📸 Gala-Dalí 廣場拍全景（穹頂＋蛋＋麵包）。</p></div>
+
+<div class="ib"><h4>💎 ❺ 珠寶館 Dalí·Joyas（主館旁，同票）</h4>
+<p>37套金飾。「跳動的心」（The Royal Heart）是用紅寶石和黃金打造、真的會跳動的心臟。⚠️ 可能比主館早關30分鐘，先去或最後去都好，別漏掉。</p></div>
+
+</div>
+
+<!-- 伴手禮 -->
+<div class="day" id="shop">
+<div class="dh"><h2>🛍 伴手禮購物指南</h2><div class="sub">高第百年限定 × 在哪買 × 幾點開</div></div>
+
+<div class="shop-card">
+<h5>⭐ Casa Batlló 官方商店 Simbolic</h5>
+<p>📍 Passeig de Gràcia 43（Casa Batlló 入口旁）<br>
+🕐 每天 9:00~21:00<br>
+💰 <strong>不用買門票就能免費進去逛！</strong><br><br>
+被 Travel & Leisure 評為全球最佳博物館商店之一。獨家現代主義靈感珠寶、馬賽克家飾、限量紀念幣、3D立體書。<br><br>
+<strong>推薦買</strong>：獨家設計珠寶（送自己或姐妹）、馬賽克圖案絲巾、限量紀念幣</p>
+<a class="mb" href="https://www.google.com/maps?q=41.3917,2.1650" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>地圖</a>
+</div>
+
+<div class="shop-card">
+<h5>聖家堂官方商店</h5>
+<p>📍 聖家堂出口處（Carrer de la Marina 側）<br>
+🕐 隨聖家堂開放時間<br>
+<strong>推薦買</strong>：2026百年紀念版磁鐵、紀念書籍、建築模型明信片（有收藏價值）</p>
+<a class="mb" href="https://www.google.com/maps?q=41.4036,2.1744" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>地圖</a>
+</div>
+
+<div class="shop-card">
+<h5>Artgaudí（哥德區多據點）</h5>
+<p>📍 哥德區 Carrer de Ferran 附近 / Portal de l'Àngel<br>
+🕐 約 10:00~20:00<br>
+<strong>推薦買</strong>：Panot 人行道花磚鑰匙圈（~4€，有設計感又平價）、蜥蜴鑰匙圈、現代主義杯墊組、2026聖家堂紀念磁鐵</p>
+</div>
+
+<div class="shop-card">
+<h5>Gaudí Barcelona Shop</h5>
+<p>📍 多據點（蘭布拉大道 / 奎爾公園附近）<br>
+🕐 約 10:00~20:00<br>
+<strong>推薦買</strong>：高第設計門把手複製品、馬賽克陶瓷杯、<strong>70%黑巧克力六角地磚禮盒</strong>（送客戶超有品味！）、蜥蜴開瓶器</p>
+</div>
+
+<div class="ib">
+<h4>💡 伴手禮總整理：送人指南</h4>
+<p>
+<strong>送自己/姐妹</strong>：Casa Batlló 獨家珠寶<br>
+<strong>送客戶/長輩</strong>：六角地磚巧克力禮盒（70%黑巧克力）<br>
+<strong>送同事（量多）</strong>：Panot 鑰匙圈（~4€）＋ 聖家堂磁鐵（~4€）<br>
+<strong>收藏</strong>：2026百年紀念書籍/明信片
+</p>
+</div>
+</div>
+
+<!-- 實用 -->
+<div class="day" id="tips">
+<div class="dh"><h2>📋 實用資訊</h2><div class="sub">拍照・穿著・交通・官方來源</div></div>
+
+<div class="ib"><h4>🔗 聖週遊行官方來源</h4>
+<p>時間和路線每年由各兄弟會確認，通常到聖週前1~2週才定案。以下連結可隨時查最新資訊：</p>
+<a class="ref-link" href="https://www.webarcelona.net/barcelona-events/easter-processions-barcelona" target="_blank">📋 webarcelona 2026 遊行總表</a>
+<a class="ref-link" href="https://www.catalunyareligio.cat/es/recull/procesiones-semana-santa-en-barcelona-2026-toda-325947" target="_blank">📋 Catalunya Religió 2026 完整列表</a>
+<a class="ref-link" href="https://www.barcelonaenhorasdeoficina.com/viernes-santo-procesion-barcelona/" target="_blank">🗺 受難日三場遊行街道路線</a>
+<a class="ref-link" href="https://www.hcchotels.com/en/blog/holy-week-barcelona-2026-plans-guide/" target="_blank">📖 HCC Hotels 2026 聖週指南</a>
+<p style="margin-top:10px;font-size:11.5px;color:#5a5a5a">💡 到了巴塞隆納可以直接去 Santa Anna 教堂（Carrer de Santa Anna 29）問 Bona Mort 兄弟會的人，他們最清楚。</p>
+</div>
+
+
+<div class="ib"><h4>📸 遊行拍照禮儀</h4><p>
+<strong>可以拍</strong>：遊行隊伍、聖像出教堂、大場景人群照。<br>
+<strong>關閉閃光燈</strong>：最重要的一條。會破壞氛圍、干擾 costaleros 視線。<br>
+<strong>mantilla 黑紗女性</strong>：側面/背影氛圍照OK，非常有畫面。正面近距離先問一聲 <strong>「¿Puedo?」</strong>（可以嗎？）多數人會很高興。<br>
+<strong>路邊觀眾</strong>：wide shot OK，不要特寫陌生人的臉。<br>
+<strong>教堂內</strong>：可拍但不要閃光燈。彌撒中盡量不動。</p></div>
+
+<div class="ib"><h4>👗 穿著建議</h4><p>
+<strong>看遊行</strong>：日常春裝。深色融入氛圍但非必須。穿舒適鞋子（走很多路站很久）。<br>
+<strong>進教堂/彌撒</strong>：肩膀遮蓋（帶薄外套/披肩），長褲或及膝裙。不需全黑。<br>
+<strong>4月天氣</strong>：白天12~18°C。洋蔥式穿法。晚上看遊行偏涼帶薄外套。偶有陣雨帶折疊傘。</p></div>
+
+
+
+</div>
+
+</div>
+
+<div class="day" id="esp">
+<div class="dh"><h2>🇪🇸 旅行實用西班牙文</h2><div class="sub">發音提示：j 像「ㄏ」、ll 像「鄢」、ñ 像「尼」、r 要彈舌</div></div>
+
+<div class="ib"><h4>👋 打招呼＆禮貌</h4><p>
+<strong>Hola</strong>（歐拉）= 你好<br>
+<strong>Buenos días</strong>（布唉諾斯 迪亞斯）= 早安<br>
+<strong>Buenas tardes</strong>（布唉納斯 塔爾德斯）= 午安/下午好<br>
+<strong>Buenas noches</strong>（布唉納斯 諾乞斯）= 晚安<br>
+<strong>Por favor</strong>（波爾 法沃爾）= 請<br>
+<strong>Gracias</strong>（葛拉西亞斯）= 謝謝<br>
+<strong>Muchas gracias</strong>（木洽斯 葛拉西亞斯）= 非常感謝<br>
+<strong>De nada</strong>（嘚 那達）= 不客氣<br>
+<strong>Perdón / Disculpe</strong>（配爾東 / 迪斯酷爾配）= 不好意思/抱歉<br>
+<strong>Sí / No</strong>（西 / 諾）= 是 / 不是</p></div>
+
+<div class="ib"><h4>🍽 餐廳必備</h4><p>
+<strong>Una mesa para tres, por favor</strong>（烏那 沒薩 把拉 特雷斯）= 3位，謝謝<br>
+<strong>La carta / El menú</strong>（拉 卡爾塔 / 耶兒 沒奴）= 菜單<br>
+<strong>¿Qué recomienda?</strong>（凱 瑞科米嗯達？）= 推薦什麼？<br>
+<strong>Esto, por favor</strong>（ㄟ斯托 波爾法沃爾）= 這個，謝謝（用指的）<br>
+<strong>La cuenta, por favor</strong>（拉 昆塔 波爾法沃爾）= 買單<br>
+<strong>¿Está incluida la propina?</strong>（ㄟ斯塔 英克路伊達 拉 波比那？）= 含小費嗎？<br>
+<strong>Agua con gas / sin gas</strong>（阿瓜 空嗄斯 / 辛嗄斯）= 氣泡水 / 無氣泡水<br>
+<strong>Una caña</strong>（烏那 卡尼亞）= 一小杯生啤酒<br>
+<strong>Un café con leche</strong>（溫 卡費 空 雷乞）= 拿鐵<br>
+<strong>¿Tienen algo sin gluten?</strong>（鐵唉嫩 阿兒狗 辛 格路騰？）= 有無麩質的嗎？<br>
+<strong>Está muy rico / muy bueno</strong>（ㄟ斯塔 木依 里寇）= 超好吃！<br>
+<strong>Delicioso</strong>（嘚利西歐索）= 美味！</p></div>
+
+<div class="ib"><h4>🗺 問路＆交通</h4><p>
+<strong>¿Dónde está...?</strong>（東嘚 ㄟ斯塔...？）= ......在哪裡？<br>
+<strong>¿Cómo llego a...?</strong>（勾莫 耶夠 阿...？）= 怎麼去......？<br>
+<strong>Estoy perdido/a</strong>（ㄟ斯乩 配爾迪多/達）= 我迷路了<br>
+<strong>A la derecha / a la izquierda</strong>（阿拉 嘚蕊洽 / 阿拉 依斯記耶爾達）= 右轉 / 左轉<br>
+<strong>Todo recto</strong>（偷斗 蕊克多）= 直走<br>
+<strong>¿Está lejos?</strong>（ㄟ斯塔 雷乩斯？）= 遠嗎？<br>
+<strong>Parada / Estación</strong>（把拉達 / ㄟ斯塔西翁）= 站（公車/地鐵）<br>
+<strong>Billete</strong>（比耶嘚）= 車票</p></div>
+
+<div class="ib"><h4>🛍 購物＆殺價</h4><p>
+<strong>¿Cuánto cuesta?</strong>（關多 酷ㄟ斯塔？）= 多少錢？<br>
+<strong>Es muy caro</strong>（ㄟ斯 木依 卡柔）= 太貴了<br>
+<strong>¿Tiene algo más barato?</strong>（鐵唉嫩 阿兒狗 馬斯 巴拉多？）= 有便宜一點的嗎？<br>
+<strong>Me lo llevo</strong>（沒 羅 耶渥）= 我要買<br>
+<strong>¿Puedo pagar con tarjeta?</strong>（噗唉斗 巴嘎爾 空 塔爾嘿塔？）= 可以刷卡嗎？<br>
+<strong>Solo estoy mirando</strong>（索羅 ㄟ斯乩 咪蘭多）= 只是看看</p></div>
+
+<div class="ib"><h4>🆘 緊急＆實用</h4><p>
+<strong>¡Ayuda!</strong>（阿優達！）= 救命！<br>
+<strong>Necesito un médico</strong>（嫩瑟西多 溫 沒迪寇）= 我需要看醫生<br>
+<strong>¿Dónde está el baño?</strong>（東嘚 ㄟ斯塔 耶爾 巴尼歐？）= 廁所在哪？<br>
+<strong>No hablo español</strong>（諾 阿布羅 ㄟ斯巴紐爾）= 我不會說西班牙文<br>
+<strong>¿Habla inglés?</strong>（阿布拉 英格雷斯？）= 你會說英文嗎？<br>
+<strong>No entiendo</strong>（諾 ㄟ嗯鐵嗯斗）= 我聽不懂<br>
+<strong>¿Puede repetir?</strong>（噗唉嘚 瑞配鐵爾？）= 可以再說一次嗎？<br>
+<strong>¿Puede hablar más despacio?</strong>（噗唉嘚 阿布拉爾 馬斯 嘚斯趴希歐？）= 可以說慢一點嗎？</p></div>
+
+<div class="ib"><h4>📸 看遊行專用</h4><p>
+<strong>¿Puedo hacer una foto?</strong>（噗唉斗 阿瑟爾 烏那 佛多？）= 可以拍照嗎？<br>
+<strong>¿A qué hora sale la procesión?</strong>（阿 凱 歐拉 薩雷 拉 波瑟西翁？）= 遊行幾點出發？<br>
+<strong>¿Por dónde pasa?</strong>（波爾 東嘚 帕薩？）= 會經過哪裡？<br>
+<strong>¡Guapa!</strong>（瓜帕！）= 好美！（對聖母像的讚嘆，現場很多人會喊）<br>
+<strong>¡Qué bonita!</strong>（凱 波尼塔！）= 好漂亮！<br>
+<strong>Impresionante</strong>（印波瑞希歐南嘚）= 太震撼了</p></div>
+
+<div class="ib"><h4>🔢 數字</h4><p>
+<strong>1</strong> uno（烏諾）<strong>2</strong> dos（斗斯）<strong>3</strong> tres（特雷斯）<strong>4</strong> cuatro（瓜特柔）<strong>5</strong> cinco（辛摳）<br>
+<strong>6</strong> seis（誰依斯）<strong>7</strong> siete（希唉嘚）<strong>8</strong> ocho（歐乞歐）<strong>9</strong> nueve（奴唉奔）<strong>10</strong> diez（迪唉斯）<br>
+<strong>20</strong> veinte <strong>50</strong> cincuenta <strong>100</strong> cien</p></div>
+
+<div class="ab">💡 <strong>小費</strong>：西班牙不像美國要給 15~20%。滿意的話留零頭或加 1~2€ 就夠了。很多地方帳單已含服務費。</div>
+<div class="ab">💡 <strong>加泰語 vs 西班牙語</strong>：巴塞隆納路標和菜單常用加泰語（Catalan）。「Gràcies」= 加泰語的謝謝。當地人聽到外國人說「Gràcies」會很開心。</div>
+</div>
+
+</div>
+
+<footer>CP・Brenda・Crista ❤️ Barcelona 2026<br>聖週 × 高第百年 × 達利</footer>
+<script>function S(id){document.querySelectorAll('.day').forEach(d=>d.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));event.target.classList.add('active');window.scrollTo({top:document.querySelector('nav').offsetTop,behavior:'smooth'})}</script>
+
+<script>
+(function(){
+  const API='https://commons.wikimedia.org/w/api.php';
+  
+  // EXACT FILE: use titles= API (100% reliable, always same image)
+  async function loadExact(el, filename){
+    try{
+      const url=`${API}?action=query&titles=File:${encodeURIComponent(filename)}&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=600&format=json&origin=*`;
+      const r=await fetch(url);
+      const d=await r.json();
+      const pages=d.query&&d.query.pages;
+      if(!pages) throw 'no pages';
+      const p=Object.values(pages)[0];
+      if(p.missing!==undefined) throw 'file not found';
+      const info=p.imageinfo&&p.imageinfo[0];
+      if(!info||!info.thumburl) throw 'no thumb';
+      showImage(el, info, `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(filename)}`);
+    }catch(e){el.classList.add('hide');}
+  }
+  
+  // SEARCH: use generator=search (less reliable, but filtered)
+  async function loadSearch(el, query){
+    try{
+      const url=`${API}?action=query&generator=search&gsrsearch=${encodeURIComponent(query)}&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url|extmetadata|mime|size&iiurlwidth=600&format=json&origin=*`;
+      const r=await fetch(url);
+      const d=await r.json();
+      const pages=d.query&&d.query.pages;
+      if(!pages) throw 'no results';
+      const sorted=Object.values(pages).sort((a,b)=>(a.index||0)-(b.index||0));
+      for(const p of sorted){
+        const info=p.imageinfo&&p.imageinfo[0];
+        if(!info||!info.thumburl) continue;
+        const mime=(info.mime||'').toLowerCase();
+        // Skip non-photos
+        if(mime.includes('svg')||mime.includes('pdf')||mime.includes('tiff')||mime.includes('ogg')) continue;
+        // Skip tiny images (icons, logos)
+        const w=info.width||0, h=info.height||0;
+        if(w<200||h<200) continue;
+        // Skip by filename patterns
+        const fn=(p.title||'').toLowerCase();
+        if(fn.includes('icon')||fn.includes('logo')||fn.includes('map')||fn.includes('flag')||fn.includes('coat')||fn.includes('escudo')||fn.includes('banner')||fn.includes('diagram')) continue;
+        const commonsUrl=`https://commons.wikimedia.org/wiki/${encodeURIComponent(p.title)}`;
+        showImage(el, info, commonsUrl);
+        return;
+      }
+      throw 'no suitable image';
+    }catch(e){el.classList.add('hide');}
+  }
+  
+  function showImage(el, info, commonsUrl){
+    const img=document.createElement('img');
+    img.loading='lazy';
+    img.alt=el.dataset.label||'';
+    img.src=info.thumburl;
+    img.onerror=function(){el.classList.add('hide');};
+    
+    let artist='';
+    try{artist=info.extmetadata.Artist.value.replace(/<[^>]*>/g,'').trim();}catch(e){}
+    
+    const link=document.createElement('a');
+    link.href=commonsUrl;
+    link.target='_blank';
+    link.title='點擊查看原圖 (Wikimedia Commons)';
+    link.style.display='block';
+    
+    const credit=document.createElement('a');
+    credit.className='img-credit';
+    credit.href=commonsUrl;
+    credit.target='_blank';
+    credit.textContent=(artist?artist.substring(0,35)+' · ':'')+'Wikimedia Commons';
+    
+    link.appendChild(img);
+    el.innerHTML='';
+    el.appendChild(link);
+    el.appendChild(credit);
+  }
+  
+  // Process all image containers
+  document.querySelectorAll('.wiki-img').forEach(el=>{
+    if(el.dataset.file){
+      loadExact(el, el.dataset.file);
+    }else if(el.dataset.search){
+      loadSearch(el, el.dataset.search);
+    }
+  });
+})();
+</script>
+</body>
+</html>
